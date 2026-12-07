@@ -3,11 +3,11 @@ __MACOSX/
 .DS_Store
 
 # Python
-research-atlas/.venv/
-research-atlas/__pycache__/
-research-atlas/**/__pycache__/
+research-pond/.venv/
+research-pond/__pycache__/
+research-pond/**/__pycache__/
 *.py[cod]
 
 # Frontend
-research-atlas/frontend/node_modules/
-research-atlas/frontend/dist/
+research-pond/frontend/node_modules/
+research-pond/frontend/dist/
