@@ -1,0 +1,13 @@
+# macOS archive metadata
+__MACOSX/
+.DS_Store
+
+# Python
+research-atlas/.venv/
+research-atlas/__pycache__/
+research-atlas/**/__pycache__/
+*.py[cod]
+
+# Frontend
+research-atlas/frontend/node_modules/
+research-atlas/frontend/dist/
